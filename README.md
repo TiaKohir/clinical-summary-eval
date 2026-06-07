@@ -1,5 +1,9 @@
 # Clinical Summary Eval
 
+![status: active research](https://img.shields.io/badge/status-active%20research-brightgreen) ![stage: in progress](https://img.shields.io/badge/stage-in%20progress-orange) ![domain: healthcare AI](https://img.shields.io/badge/domain-healthcare%20AI-blue)
+
+> 🔬 **Active research — in progress.** This is a living project; the design and findings evolve as I iterate. Feedback and issues welcome.
+
 **A small, opinionated eval harness for clinical note summarization — built to answer one question: _is this summary clinically good enough to put in front of a clinician?_**
 
 > Part of my [AI Lab](https://github.com/TiaKohir) — homegrown research on healthcare AI deployment, adoption, and impact measurement.
