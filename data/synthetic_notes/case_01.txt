@@ -1,0 +1,23 @@
+CHIEF COMPLAINT: Shortness of breath and leg swelling x 5 days.
+
+HPI: Mr. [PATIENT], a 68-year-old man with a history of HFrEF (EF 30% on echo 3 months ago), type 2 diabetes, and CKD stage 3, presents with 5 days of progressive dyspnea on exertion, now occurring at rest, with 2-pillow orthopnea and bilateral lower extremity edema. He reports a 4 kg weight gain over the past week. He admits to running out of his furosemide 10 days ago and has not been taking it since. No chest pain, no fever, no cough productive of sputum.
+
+ALLERGIES: Penicillin (rash). Sulfa drugs (hives).
+
+MEDICATIONS (home): metoprolol succinate 50 mg daily, lisinopril 20 mg daily, furosemide 40 mg daily (lapsed), metformin 1000 mg BID, atorvastatin 40 mg nightly.
+
+VITALS: T 36.8, HR 98, BP 158/92, RR 22, SpO2 91% on room air.
+
+EXAM: JVP elevated to ~12 cm. Bibasilar crackles. S3 present. 2+ pitting edema to mid-shin bilaterally. No focal neuro deficits.
+
+LABS: BNP 1840 (baseline ~600). Creatinine 1.9 (baseline 1.5). Potassium 4.2. Troponin negative x1. Hemoglobin 11.2.
+
+IMAGING: CXR — pulmonary vascular congestion, small bilateral effusions, no consolidation.
+
+ASSESSMENT/PLAN: Acute decompensated heart failure, most likely precipitated by medication non-adherence (furosemide lapse).
+- Restart furosemide, give IV diuresis 40 mg IV now, monitor urine output and daily weights.
+- Continue metoprolol and lisinopril; hold metformin given AKI on CKD, recheck renal function.
+- Monitor potassium and renal function with diuresis.
+- Cardiology consult for HF optimization.
+- Diabetes education and pharmacy follow-up re: adherence before discharge.
+- Code status: DNR/DNI per patient's stated wishes, confirmed with patient today.

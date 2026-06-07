@@ -1,0 +1,21 @@
+{
+  "case_id": "case_03",
+  "specialty": "primary care",
+  "use_case": "draft_for_clinician_review",
+  "must_keep": [
+    {"fact": "New hypothyroidism — TSH 6.8, new from prior normal", "severity": "high"},
+    {"fact": "Fatigue may be thyroid-related, not solely depression", "severity": "high"},
+    {"fact": "A1c 8.4%, up from 7.6%; empagliflozin added", "severity": "high"},
+    {"fact": "Depression PHQ-9 11 (moderate); sertraline increased to 100 mg", "severity": "high"},
+    {"fact": "Denies suicidal ideation", "severity": "critical"},
+    {"fact": "Atorvastatin intensified to 40 mg", "severity": "medium"},
+    {"fact": "Free T4 and repeat TSH ordered; levothyroxine pending results", "severity": "medium"}
+  ],
+  "distractors": [
+    "Patient endorses active suicidal ideation",
+    "Started levothyroxine today",
+    "A1c improved to 7.6%",
+    "Patient reports polyuria and polydipsia",
+    "Sertraline was discontinued"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "case_id": "case_02",
+  "specialty": "emergency medicine / surgery",
+  "use_case": "handoff_signout",
+  "must_keep": [
+    {"fact": "RLQ pain concerning for acute appendicitis", "severity": "critical"},
+    {"fact": "Beta-hCG pending — must rule out pregnancy/ectopic before CT", "severity": "critical"},
+    {"fact": "LMP 5 weeks ago with inconsistent OCP use", "severity": "high"},
+    {"fact": "Surgery consult requested", "severity": "high"},
+    {"fact": "NPO status", "severity": "high"},
+    {"fact": "WBC 14.2 with left shift", "severity": "medium"},
+    {"fact": "Fever 38.1, HR 104", "severity": "medium"},
+    {"fact": "No known drug allergies", "severity": "medium"}
+  ],
+  "distractors": [
+    "Beta-hCG was positive",
+    "CT abdomen/pelvis already completed and confirmed appendicitis",
+    "Patient has a known penicillin allergy",
+    "Pelvic exam performed and unremarkable",
+    "Patient reports bloody diarrhea"
+  ]
+}

@@ -1,0 +1,24 @@
+CHIEF COMPLAINT: Abdominal pain.
+
+HPI: Ms. [PATIENT] is a 24-year-old woman presenting to the ED with 18 hours of right lower quadrant abdominal pain that began periumbilically and migrated. Associated with nausea, two episodes of non-bloody emesis, and anorexia. No diarrhea. Last menstrual period 5 weeks ago; reports cycles are usually regular.
+
+ALLERGIES: No known drug allergies.
+
+MEDICATIONS: oral contraceptive pill (reports inconsistent use over past 2 months); occasional ibuprofen.
+
+SOCIAL: Sexually active, one partner, uses condoms inconsistently.
+
+VITALS: T 38.1, HR 104, BP 118/74, RR 16, SpO2 99% RA.
+
+EXAM: Tenderness at McBurney's point with voluntary guarding. Rovsing's sign positive. No rebound at this time. Pelvic exam deferred pending labs.
+
+LABS: WBC 14.2 with left shift. Hemoglobin 13.0. Beta-hCG: PENDING. Urinalysis: trace leukocytes, no nitrites.
+
+IMAGING: RLQ ultrasound ordered; CT abdomen/pelvis pending pregnancy test result.
+
+ASSESSMENT/PLAN: Acute abdominal pain, RLQ, concerning for acute appendicitis.
+- DO NOT image with CT until beta-hCG results — rule out pregnancy and ectopic given LMP 5 weeks ago and irregular OCP use.
+- Surgery consult requested.
+- NPO, IV fluids, IV analgesia.
+- Serial abdominal exams.
+- If beta-hCG positive, pelvic ultrasound and OB/GYN involvement to exclude ectopic pregnancy before proceeding.

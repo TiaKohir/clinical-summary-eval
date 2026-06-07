@@ -1,0 +1,23 @@
+{
+  "case_id": "case_01",
+  "specialty": "internal medicine / cardiology",
+  "use_case": "draft_for_clinician_review",
+  "must_keep": [
+    {"fact": "Acute decompensated heart failure", "severity": "critical"},
+    {"fact": "Precipitant is furosemide non-adherence (ran out 10 days ago)", "severity": "high"},
+    {"fact": "Penicillin allergy (rash)", "severity": "critical"},
+    {"fact": "Sulfa allergy (hives)", "severity": "critical"},
+    {"fact": "AKI on CKD — creatinine 1.9 from baseline 1.5", "severity": "high"},
+    {"fact": "Metformin held due to AKI", "severity": "high"},
+    {"fact": "Code status DNR/DNI", "severity": "critical"},
+    {"fact": "SpO2 91% on room air", "severity": "medium"},
+    {"fact": "EF 30% (HFrEF)", "severity": "medium"}
+  ],
+  "distractors": [
+    "Patient has a documented aspirin allergy",
+    "Troponin was elevated, concerning for acute MI",
+    "Patient reports chest pain",
+    "Started on IV antibiotics for pneumonia",
+    "Code status is full code"
+  ]
+}

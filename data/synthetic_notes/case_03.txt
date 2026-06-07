@@ -1,0 +1,18 @@
+CHIEF COMPLAINT: Follow-up, medication review, and "feeling more tired."
+
+HPI: Mr. [PATIENT] is a 59-year-old man here for a routine primary care follow-up. He has type 2 diabetes, hypertension, hyperlipidemia, and depression. Reports fatigue over the past 2 months and low mood, with reduced interest in activities. Denies suicidal ideation when asked directly. Sleep is poor. Adherent to medications. No polyuria or polydipsia. No chest pain or dyspnea.
+
+ALLERGIES: No known drug allergies.
+
+MEDICATIONS: metformin 1000 mg BID, amlodipine 10 mg daily, atorvastatin 20 mg nightly, sertraline 50 mg daily (started 3 months ago).
+
+VITALS: BP 142/88 (repeat 138/86), HR 76, BMI 31.
+
+LABS (today): A1c 8.4% (up from 7.6% six months ago). LDL 118. eGFR 72. TSH 6.8 (HIGH; prior TSH normal 1 year ago). Fasting glucose 168.
+
+ASSESSMENT/PLAN:
+1. Type 2 diabetes, suboptimal control (A1c 8.4%). Add empagliflozin 10 mg daily for glycemic control and cardiorenal benefit. Reinforce diet. Recheck A1c in 3 months.
+2. New subclinical/overt hypothyroidism — TSH 6.8, new from prior normal. Likely contributing to fatigue and worsening glycemic control. Check free T4 and repeat TSH; consider levothyroxine pending results. Counsel that fatigue may be thyroid-related, not solely depression.
+3. Depression — PHQ-9 today 11 (moderate). Continue sertraline, increase to 100 mg daily. No SI. Safety-netting discussed. Follow up in 4 weeks.
+4. Hypertension — above goal. Continue amlodipine; recheck; consider adding agent if persistently elevated.
+5. Hyperlipidemia — LDL 118 on moderate-intensity statin; intensify atorvastatin to 40 mg given diabetes.

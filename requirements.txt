@@ -1,0 +1,11 @@
+# Core harness has no hard dependencies — it runs offline on the stdlib alone:
+#     python -m src.harness --offline
+#
+# Install only the SDKs for the models you want to run live:
+anthropic>=0.40        # Claude
+openai>=1.40           # GPT
+google-generativeai>=0.8  # Gemini
+
+# Optional, for the notebook walkthrough:
+# jupyter
+# pandas
